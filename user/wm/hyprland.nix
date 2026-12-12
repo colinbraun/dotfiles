@@ -13,6 +13,7 @@ in
   ];
 
   home.file."${wallpaperPath}".source = ./super-mario-world-map-by-matt-vince-1920x1080.png;
+  home.file.".config/hypr/hypridle.conf".source = ./hypridle.conf;
 
   wayland.windowManager.hyprland = {
     enable = true;
@@ -30,6 +31,7 @@ in
     fuzzel # Application launcher like rofi
     grim # Grab imges from wayland compositor
     gsettings-desktop-schemas # Is this needed???
+    hypridle
     hyprsunset
     killall
     kitty

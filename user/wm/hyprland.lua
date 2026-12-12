@@ -215,6 +215,7 @@ hl.on("hyprland.start", function()
   hl.exec_cmd("pypr")
   -- waybar
   hl.exec_cmd("waybar")
+  hl.exec_cmd("hypridle")
 
   -- Wallpaper
   hl.exec_cmd("swaybg --image $XDG_PICTURES_DIR/Wallpapers/wallpaper.*")
