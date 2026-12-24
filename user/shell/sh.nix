@@ -21,6 +21,7 @@ let
     gb = "git branch";
     gbl = "git blame -w";
     gc = "git commit --verbose";
+    gca = "git commit --amend";
     gcl = "git clean";
     gco = "git checkout";
     gcp = "git cherry-pick";

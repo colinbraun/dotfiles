@@ -90,6 +90,7 @@
   environment.systemPackages = with pkgs; [
     # Forces the compiler to link breeze icons/cursors to /run/current-system/sw/share/icons
     kdePackages.breeze
+    lutris
   ];
   systemd.services.plasmalogin.environment = {
     XCURSOR_PATH = "/run/current-system/sw/share/icons";
@@ -98,5 +99,5 @@
     WLR_NO_HARDWARE_CURSORS = "1"; # Forces the GPU to draw the cursor via software buffer
   };
 
-  services.flatpak.enable = true;
+  services.desktopManager.plasma6.enable = true;
 }

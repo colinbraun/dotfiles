@@ -129,8 +129,11 @@ hl.gesture({
 -- Terminal
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd(terminal))
 
--- Kill active window
+-- Gracefully close the active window
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
+
+-- Kill (SIGKILL) the active window
+hl.bind(mainMod .. " + T", hl.dsp.window.kill())
 
 -- Exit Hyprland
 hl.bind(mainMod .. " + M", hl.dsp.exit())
@@ -140,6 +143,9 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 
 -- Toggle floating
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
+
+-- Toggle fullscreen
+hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))
 
 -- Application menu
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(menu))
